@@ -2,7 +2,12 @@
 <h3 align="center">A passionate Software developer from Egypt</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Roboto&size=24&pause=1000&color=%233636F1&center=true&vCenter=true&lines=Hi,+I'm+Reyad+Mohamed+Fathy!;Software+Engineer!;Frontend+Developer"/>
+  <a href="https://git.io/typing-svg">
+    <img
+      src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=22&duration=3500&pause=900&color=36BCF7&center=true&vCenter=true&width=700&lines=Hi%2C+I%E2%80%99m+Eslam+Mokhtar+%F0%9F%91%8B;Full%E2%80%91Stack+Developer+from+Egypt+%F0%9F%87%AA%F0%9F%87%AC;I+build+web+apps+end%E2%80%91to%E2%80%91end"
+      alt="Typing SVG"
+    />
+  </a>
 </p>
 
 
