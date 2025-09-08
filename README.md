@@ -1,6 +1,11 @@
 <h1 align="center">Hi 👋, I'm Eslam Mokhtar</h1>
 <h3 align="center">A passionate Software developer from Egypt</h3>
 
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Roboto&size=24&pause=1000&color=%233636F1&center=true&vCenter=true&lines=Hi,+I'm+Reyad+Mohamed+Fathy!;Software+Engineer!;Frontend+Developer"/>
+</p>
+
+
 - 🔭 I’m currently working on **Open Source Web Applications**
 
 - 👨‍💻 All of my projects are available at [http://eslam-portfolio-seven.vercel.app/](http://eslam-portfolio-seven.vercel.app/)
